@@ -16,253 +16,13 @@
     "note": "気象庁・横浜地方気象台の10分値を使用する。"
   },
   "timezone": "Asia/Tokyo",
-  "updatedAt": "2026-12-31T19:30:00+09:00",
+  "updatedAt": "2027-01-01T03:30:00+09:00",
   "source": {
     "name": "気象庁 AMeDAS",
     "url": "https://www.jma.go.jp/bosai/amedas/",
     "stationId": "46106"
   },
   "observations": [
-    {
-      "time": "2026-12-17T19:30:00+09:00",
-      "pressure": 1006.3,
-      "pressureMsl": 1011.5
-    },
-    {
-      "time": "2026-12-17T19:40:00+09:00",
-      "pressure": 1006.5,
-      "pressureMsl": 1011.7
-    },
-    {
-      "time": "2026-12-17T19:50:00+09:00",
-      "pressure": 1006.5,
-      "pressureMsl": 1011.7
-    },
-    {
-      "time": "2026-12-17T20:00:00+09:00",
-      "pressure": 1006.1,
-      "pressureMsl": 1011.3
-    },
-    {
-      "time": "2026-12-17T20:10:00+09:00",
-      "pressure": 1006.2,
-      "pressureMsl": 1011.4
-    },
-    {
-      "time": "2026-12-17T20:20:00+09:00",
-      "pressure": 1005.9,
-      "pressureMsl": 1011.1
-    },
-    {
-      "time": "2026-12-17T20:30:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-17T20:40:00+09:00",
-      "pressure": 1005.9,
-      "pressureMsl": 1011.1
-    },
-    {
-      "time": "2026-12-17T20:50:00+09:00",
-      "pressure": 1005.8,
-      "pressureMsl": 1011.0
-    },
-    {
-      "time": "2026-12-17T21:00:00+09:00",
-      "pressure": 1005.7,
-      "pressureMsl": 1010.9
-    },
-    {
-      "time": "2026-12-17T21:10:00+09:00",
-      "pressure": 1005.5,
-      "pressureMsl": 1010.7
-    },
-    {
-      "time": "2026-12-17T21:20:00+09:00",
-      "pressure": 1005.9,
-      "pressureMsl": 1011.1
-    },
-    {
-      "time": "2026-12-17T21:30:00+09:00",
-      "pressure": 1005.8,
-      "pressureMsl": 1011.0
-    },
-    {
-      "time": "2026-12-17T21:40:00+09:00",
-      "pressure": 1005.7,
-      "pressureMsl": 1010.9
-    },
-    {
-      "time": "2026-12-17T21:50:00+09:00",
-      "pressure": 1005.5,
-      "pressureMsl": 1010.7
-    },
-    {
-      "time": "2026-12-17T22:00:00+09:00",
-      "pressure": 1005.8,
-      "pressureMsl": 1011.0
-    },
-    {
-      "time": "2026-12-17T22:10:00+09:00",
-      "pressure": 1005.7,
-      "pressureMsl": 1010.9
-    },
-    {
-      "time": "2026-12-17T22:20:00+09:00",
-      "pressure": 1005.6,
-      "pressureMsl": 1010.8
-    },
-    {
-      "time": "2026-12-17T22:30:00+09:00",
-      "pressure": 1005.5,
-      "pressureMsl": 1010.7
-    },
-    {
-      "time": "2026-12-17T22:40:00+09:00",
-      "pressure": 1005.8,
-      "pressureMsl": 1011.0
-    },
-    {
-      "time": "2026-12-17T22:50:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-17T23:00:00+09:00",
-      "pressure": 1005.6,
-      "pressureMsl": 1010.8
-    },
-    {
-      "time": "2026-12-17T23:10:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-17T23:20:00+09:00",
-      "pressure": 1006.2,
-      "pressureMsl": 1011.4
-    },
-    {
-      "time": "2026-12-17T23:30:00+09:00",
-      "pressure": 1006.2,
-      "pressureMsl": 1011.4
-    },
-    {
-      "time": "2026-12-17T23:40:00+09:00",
-      "pressure": 1006.2,
-      "pressureMsl": 1011.4
-    },
-    {
-      "time": "2026-12-17T23:50:00+09:00",
-      "pressure": 1006.1,
-      "pressureMsl": 1011.3
-    },
-    {
-      "time": "2026-12-18T00:00:00+09:00",
-      "pressure": 1006.1,
-      "pressureMsl": 1011.3
-    },
-    {
-      "time": "2026-12-18T00:10:00+09:00",
-      "pressure": 1005.9,
-      "pressureMsl": 1011.1
-    },
-    {
-      "time": "2026-12-18T00:20:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-18T00:30:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-18T00:40:00+09:00",
-      "pressure": 1006.0,
-      "pressureMsl": 1011.2
-    },
-    {
-      "time": "2026-12-18T00:50:00+09:00",
-      "pressure": 1006.3,
-      "pressureMsl": 1011.5
-    },
-    {
-      "time": "2026-12-18T01:00:00+09:00",
-      "pressure": 1006.4,
-      "pressureMsl": 1011.6
-    },
-    {
-      "time": "2026-12-18T01:10:00+09:00",
-      "pressure": 1006.4,
-      "pressureMsl": 1011.6
-    },
-    {
-      "time": "2026-12-18T01:20:00+09:00",
-      "pressure": 1006.7,
-      "pressureMsl": 1011.9
-    },
-    {
-      "time": "2026-12-18T01:30:00+09:00",
-      "pressure": 1006.9,
-      "pressureMsl": 1012.1
-    },
-    {
-      "time": "2026-12-18T01:40:00+09:00",
-      "pressure": 1007.0,
-      "pressureMsl": 1012.2
-    },
-    {
-      "time": "2026-12-18T01:50:00+09:00",
-      "pressure": 1006.9,
-      "pressureMsl": 1012.1
-    },
-    {
-      "time": "2026-12-18T02:00:00+09:00",
-      "pressure": 1007.1,
-      "pressureMsl": 1012.3
-    },
-    {
-      "time": "2026-12-18T02:10:00+09:00",
-      "pressure": 1007.1,
-      "pressureMsl": 1012.3
-    },
-    {
-      "time": "2026-12-18T02:20:00+09:00",
-      "pressure": 1007.1,
-      "pressureMsl": 1012.3
-    },
-    {
-      "time": "2026-12-18T02:30:00+09:00",
-      "pressure": 1007.3,
-      "pressureMsl": 1012.6
-    },
-    {
-      "time": "2026-12-18T02:40:00+09:00",
-      "pressure": 1007.3,
-      "pressureMsl": 1012.6
-    },
-    {
-      "time": "2026-12-18T02:50:00+09:00",
-      "pressure": 1007.4,
-      "pressureMsl": 1012.7
-    },
-    {
-      "time": "2026-12-18T03:00:00+09:00",
-      "pressure": 1007.4,
-      "pressureMsl": 1012.7
-    },
-    {
-      "time": "2026-12-18T03:10:00+09:00",
-      "pressure": 1007.3,
-      "pressureMsl": 1012.5
-    },
-    {
-      "time": "2026-12-18T03:20:00+09:00",
-      "pressure": 1007.1,
-      "pressureMsl": 1012.3
-    },
     {
       "time": "2026-12-18T03:30:00+09:00",
       "pressure": 1007.1,
@@ -10107,6 +9867,246 @@
       "time": "2026-12-31T19:30:00+09:00",
       "pressure": 1001.3,
       "pressureMsl": 1006.5
+    },
+    {
+      "time": "2026-12-31T19:40:00+09:00",
+      "pressure": 1001.2,
+      "pressureMsl": 1006.4
+    },
+    {
+      "time": "2026-12-31T19:50:00+09:00",
+      "pressure": 1001.0,
+      "pressureMsl": 1006.2
+    },
+    {
+      "time": "2026-12-31T20:00:00+09:00",
+      "pressure": 1000.9,
+      "pressureMsl": 1006.1
+    },
+    {
+      "time": "2026-12-31T20:10:00+09:00",
+      "pressure": 1000.5,
+      "pressureMsl": 1005.7
+    },
+    {
+      "time": "2026-12-31T20:20:00+09:00",
+      "pressure": 1000.2,
+      "pressureMsl": 1005.4
+    },
+    {
+      "time": "2026-12-31T20:30:00+09:00",
+      "pressure": 999.8,
+      "pressureMsl": 1005.0
+    },
+    {
+      "time": "2026-12-31T20:40:00+09:00",
+      "pressure": 999.5,
+      "pressureMsl": 1004.7
+    },
+    {
+      "time": "2026-12-31T20:50:00+09:00",
+      "pressure": 999.0,
+      "pressureMsl": 1004.2
+    },
+    {
+      "time": "2026-12-31T21:00:00+09:00",
+      "pressure": 998.7,
+      "pressureMsl": 1003.9
+    },
+    {
+      "time": "2026-12-31T21:10:00+09:00",
+      "pressure": 998.4,
+      "pressureMsl": 1003.6
+    },
+    {
+      "time": "2026-12-31T21:20:00+09:00",
+      "pressure": 998.4,
+      "pressureMsl": 1003.6
+    },
+    {
+      "time": "2026-12-31T21:30:00+09:00",
+      "pressure": 997.8,
+      "pressureMsl": 1003.0
+    },
+    {
+      "time": "2026-12-31T21:40:00+09:00",
+      "pressure": 997.6,
+      "pressureMsl": 1002.8
+    },
+    {
+      "time": "2026-12-31T21:50:00+09:00",
+      "pressure": 997.2,
+      "pressureMsl": 1002.4
+    },
+    {
+      "time": "2026-12-31T22:00:00+09:00",
+      "pressure": 996.8,
+      "pressureMsl": 1002.0
+    },
+    {
+      "time": "2026-12-31T22:10:00+09:00",
+      "pressure": 996.4,
+      "pressureMsl": 1001.6
+    },
+    {
+      "time": "2026-12-31T22:20:00+09:00",
+      "pressure": 995.9,
+      "pressureMsl": 1001.1
+    },
+    {
+      "time": "2026-12-31T22:30:00+09:00",
+      "pressure": 995.6,
+      "pressureMsl": 1000.8
+    },
+    {
+      "time": "2026-12-31T22:40:00+09:00",
+      "pressure": 995.1,
+      "pressureMsl": 1000.3
+    },
+    {
+      "time": "2026-12-31T22:50:00+09:00",
+      "pressure": 994.7,
+      "pressureMsl": 999.9
+    },
+    {
+      "time": "2026-12-31T23:00:00+09:00",
+      "pressure": 994.5,
+      "pressureMsl": 999.7
+    },
+    {
+      "time": "2026-12-31T23:10:00+09:00",
+      "pressure": 994.3,
+      "pressureMsl": 999.5
+    },
+    {
+      "time": "2026-12-31T23:20:00+09:00",
+      "pressure": 993.5,
+      "pressureMsl": 998.7
+    },
+    {
+      "time": "2026-12-31T23:30:00+09:00",
+      "pressure": 993.2,
+      "pressureMsl": 998.4
+    },
+    {
+      "time": "2026-12-31T23:40:00+09:00",
+      "pressure": 992.8,
+      "pressureMsl": 998.0
+    },
+    {
+      "time": "2026-12-31T23:50:00+09:00",
+      "pressure": 992.8,
+      "pressureMsl": 998.0
+    },
+    {
+      "time": "2027-01-01T00:00:00+09:00",
+      "pressure": 992.3,
+      "pressureMsl": 997.5
+    },
+    {
+      "time": "2027-01-01T00:10:00+09:00",
+      "pressure": 991.7,
+      "pressureMsl": 996.9
+    },
+    {
+      "time": "2027-01-01T00:20:00+09:00",
+      "pressure": 991.3,
+      "pressureMsl": 996.5
+    },
+    {
+      "time": "2027-01-01T00:30:00+09:00",
+      "pressure": 991.1,
+      "pressureMsl": 996.3
+    },
+    {
+      "time": "2027-01-01T00:40:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T00:50:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T01:00:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T01:10:00+09:00",
+      "pressure": 990.7,
+      "pressureMsl": 995.9
+    },
+    {
+      "time": "2027-01-01T01:20:00+09:00",
+      "pressure": 990.4,
+      "pressureMsl": 995.6
+    },
+    {
+      "time": "2027-01-01T01:30:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T01:40:00+09:00",
+      "pressure": 990.3,
+      "pressureMsl": 995.5
+    },
+    {
+      "time": "2027-01-01T01:50:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T02:00:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T02:10:00+09:00",
+      "pressure": 990.1,
+      "pressureMsl": 995.3
+    },
+    {
+      "time": "2027-01-01T02:20:00+09:00",
+      "pressure": 990.1,
+      "pressureMsl": 995.3
+    },
+    {
+      "time": "2027-01-01T02:30:00+09:00",
+      "pressure": 989.6,
+      "pressureMsl": 994.8
+    },
+    {
+      "time": "2027-01-01T02:40:00+09:00",
+      "pressure": 989.5,
+      "pressureMsl": 994.7
+    },
+    {
+      "time": "2027-01-01T02:50:00+09:00",
+      "pressure": 989.4,
+      "pressureMsl": 994.6
+    },
+    {
+      "time": "2027-01-01T03:00:00+09:00",
+      "pressure": 989.4,
+      "pressureMsl": 994.6
+    },
+    {
+      "time": "2027-01-01T03:10:00+09:00",
+      "pressure": 989.1,
+      "pressureMsl": 994.3
+    },
+    {
+      "time": "2027-01-01T03:20:00+09:00",
+      "pressure": 989.0,
+      "pressureMsl": 994.2
+    },
+    {
+      "time": "2027-01-01T03:30:00+09:00",
+      "pressure": 988.8,
+      "pressureMsl": 994.0
     }
   ]
 }

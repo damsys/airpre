@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-01",
+  "stationId": "46106",
+  "observations": [
+    {
+      "time": "2027-01-01T00:00:00+09:00",
+      "pressure": 992.3,
+      "pressureMsl": 997.5
+    },
+    {
+      "time": "2027-01-01T00:10:00+09:00",
+      "pressure": 991.7,
+      "pressureMsl": 996.9
+    },
+    {
+      "time": "2027-01-01T00:20:00+09:00",
+      "pressure": 991.3,
+      "pressureMsl": 996.5
+    },
+    {
+      "time": "2027-01-01T00:30:00+09:00",
+      "pressure": 991.1,
+      "pressureMsl": 996.3
+    },
+    {
+      "time": "2027-01-01T00:40:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T00:50:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T01:00:00+09:00",
+      "pressure": 991.0,
+      "pressureMsl": 996.2
+    },
+    {
+      "time": "2027-01-01T01:10:00+09:00",
+      "pressure": 990.7,
+      "pressureMsl": 995.9
+    },
+    {
+      "time": "2027-01-01T01:20:00+09:00",
+      "pressure": 990.4,
+      "pressureMsl": 995.6
+    },
+    {
+      "time": "2027-01-01T01:30:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T01:40:00+09:00",
+      "pressure": 990.3,
+      "pressureMsl": 995.5
+    },
+    {
+      "time": "2027-01-01T01:50:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T02:00:00+09:00",
+      "pressure": 990.2,
+      "pressureMsl": 995.4
+    },
+    {
+      "time": "2027-01-01T02:10:00+09:00",
+      "pressure": 990.1,
+      "pressureMsl": 995.3
+    },
+    {
+      "time": "2027-01-01T02:20:00+09:00",
+      "pressure": 990.1,
+      "pressureMsl": 995.3
+    },
+    {
+      "time": "2027-01-01T02:30:00+09:00",
+      "pressure": 989.6,
+      "pressureMsl": 994.8
+    },
+    {
+      "time": "2027-01-01T02:40:00+09:00",
+      "pressure": 989.5,
+      "pressureMsl": 994.7
+    },
+    {
+      "time": "2027-01-01T02:50:00+09:00",
+      "pressure": 989.4,
+      "pressureMsl": 994.6
+    },
+    {
+      "time": "2027-01-01T03:00:00+09:00",
+      "pressure": 989.4,
+      "pressureMsl": 994.6
+    },
+    {
+      "time": "2027-01-01T03:10:00+09:00",
+      "pressure": 989.1,
+      "pressureMsl": 994.3
+    },
+    {
+      "time": "2027-01-01T03:20:00+09:00",
+      "pressure": 989.0,
+      "pressureMsl": 994.2
+    },
+    {
+      "time": "2027-01-01T03:30:00+09:00",
+      "pressure": 988.8,
+      "pressureMsl": 994.0
+    }
+  ]
+}
